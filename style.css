@@ -294,27 +294,15 @@ a {
 /* Categories */
 
 .category-grid {
-
     display: grid;
-
     grid-template-columns: repeat(4, 1fr);
-
     gap: 20px;
-
 }
 
 .category-card {
-
-    border: 1px solid #eeeeee;
-
-    padding: 30px 25px;
-
+    width: 100%;
+    overflow: hidden;
     border-radius: 12px;
-
-    background: #ffffff;
-
-    transition: 0.3s;
-
 }
 
 .category-card:hover {
@@ -720,4 +708,10 @@ a {
     object-fit: cover;
     display: block;
     border-radius: 12px;
+}
+@media (max-width: 768px) {
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
 }
