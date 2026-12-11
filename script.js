@@ -79,7 +79,7 @@ function showProjects(category = "all") {
 
         card.className = "project-card";
 
-        card.href = `project.html?id=${encodeURIComponent(project.id)}`;
+        card.href = `project/project.html?id=${encodeURIComponent(project.id)}`;
 
         card.innerHTML = `
     <img src="${project.image}" alt="${project.title}">
